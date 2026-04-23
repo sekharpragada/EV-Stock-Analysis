@@ -46,7 +46,7 @@ for col in num_cols:
 
     outliers = df[(df[col] < lower) | (df[col] > upper)]
     print(col, "outliers:", len(outliers))
-
+print("hello"
 # -----------------------------
 # OBJECTIVE 1: CORRELATION
 # -----------------------------
