@@ -8,7 +8,7 @@ from scipy.stats import ttest_1samp
 # 1. LOAD DATASET
 # -----------------------------
 df = pd.read_csv("stock_market_data.csv", header=[0,1], index_col=0)
-
+print()
 # -----------------------------
 # 2. CLEAN DATA
 # -----------------------------
