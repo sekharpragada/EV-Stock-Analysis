@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -160,7 +160,7 @@ print("y =", slope, "* x +", intercept)
 plt.figure()
 sns.regplot(x=x, y=y)
 plt.title("Regression Plot (AAPL vs TSLA)")
-=======
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -323,5 +323,5 @@ print("y =", slope, "* x +", intercept)
 plt.figure()
 sns.regplot(x=x, y=y)
 plt.title("Regression Plot (AAPL vs TSLA)")
->>>>>>> ae2f1be4c2167f2a38f2bf703b76eec559a147b6
+
 plt.show()
